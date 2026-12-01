@@ -1,7 +1,7 @@
 {
-  "version": "3.4-76",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-76/update-3.4-76.zip",
-  "sha256": "190343df45ec938effa844d1a9a3fc6ecc20b550da80d6b482e57984567f8b72",
-  "sig": "MEYCIQDUPOA176ItMSeG7WN/pyJFf9yQiuE9pm3PPXYKFXbNvQIhAJVNDrQ79eprU7Wq3drwWqhbrEx2aEAkM5TyCRP+6Goj",
-  "notes": "Las flechas del teclado mueven entre celdas de las tablas editables (también al editar: confirman el valor y pasan a la celda de arriba, abajo, izquierda o derecha). Tab y Enter siguen igual."
+  "version": "3.4-77",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-77/update-3.4-77.zip",
+  "sha256": "20e88330a23473fde553b5dfc944210c518d9fb01584be5f55a75a840e145e08",
+  "sig": "MEUCIQDF5IQjIel6iZIcm144QGXIJI0Wl28S54lbv0CWRxPybwIgNKE12KzBMGD+VYsDcqcjOFHcdH8rYZw3oMKgoe0zKDc=",
+  "notes": "Nueva sección Reuniones con padres: alumnos activos de los grupos con Reading (Flyers, B1, B2), hermanos unidos por apellidos (editable), horario de reuniones en dos días de 16:00 a 21:00 en orden Flyers, B1, B2, y exportación a PDF y CSV. Todo se calcula en tu ordenador."
 }
