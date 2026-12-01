@@ -1,7 +1,7 @@
 {
-  "version": "3.4-74",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-74/update-3.4-74.zip",
-  "sha256": "c405a643a1db80f0929034232a56c56ba0aa1625ac4d9c38b7d1479ec9e896bf",
-  "sig": "MEUCIQCDU9679p6qmoZ7gyJWrb8OGE6zJ8X0wksOS9IzoulRuAIgIOgkGjmZIdaSQR912IqdLbeMNdx0bSrLSVKhRMNgN3k=",
-  "notes": "Nota proporcional por escala Cambridge cuando faltan partes (marcada como provisional), segunda tabla Reading + Use of English con nota global estimada, y cabeceras que aclaran que se introducen PUNTOS (Part 5 y 6: 2 por pregunta; Part 4 UoE: hasta 2)."
+  "version": "3.4-75",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-75/update-3.4-75.zip",
+  "sha256": "86258628c6c2d8cb4571f073e8f0c627597a139ee74941e5992a7ac590e27afa",
+  "sig": "MEQCIFGd2Aie4l+LrtlLdkzNGo8EdbDR9qLbWxBFgBbcKmnSAiBfRXIuh3crjcfHKsfrCDnRz0DqhY/gTiHLnCsjRKeIRA==",
+  "notes": "Speaking B1 Preliminary: puntuación por parte (GV, DM, PR, IC de 0 a 5 por cada parte P1-P4) y Global Achievement x2; total sobre 30 y nota Cambridge estimada por proporcionalidad (Reading y Listening), que entra en el global. Los datos guardados no se tocan."
 }
