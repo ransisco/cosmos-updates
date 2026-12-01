@@ -1,7 +1,7 @@
 {
-  "version": "3.4-75",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-75/update-3.4-75.zip",
-  "sha256": "86258628c6c2d8cb4571f073e8f0c627597a139ee74941e5992a7ac590e27afa",
-  "sig": "MEQCIFGd2Aie4l+LrtlLdkzNGo8EdbDR9qLbWxBFgBbcKmnSAiBfRXIuh3crjcfHKsfrCDnRz0DqhY/gTiHLnCsjRKeIRA==",
-  "notes": "Speaking B1 Preliminary: puntuación por parte (GV, DM, PR, IC de 0 a 5 por cada parte P1-P4) y Global Achievement x2; total sobre 30 y nota Cambridge estimada por proporcionalidad (Reading y Listening), que entra en el global. Los datos guardados no se tocan."
+  "version": "3.4-76",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-76/update-3.4-76.zip",
+  "sha256": "190343df45ec938effa844d1a9a3fc6ecc20b550da80d6b482e57984567f8b72",
+  "sig": "MEYCIQDUPOA176ItMSeG7WN/pyJFf9yQiuE9pm3PPXYKFXbNvQIhAJVNDrQ79eprU7Wq3drwWqhbrEx2aEAkM5TyCRP+6Goj",
+  "notes": "Las flechas del teclado mueven entre celdas de las tablas editables (también al editar: confirman el valor y pasan a la celda de arriba, abajo, izquierda o derecha). Tab y Enter siguen igual."
 }
