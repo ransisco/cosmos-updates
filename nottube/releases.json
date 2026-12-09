@@ -1,11 +1,11 @@
 {
-  "tag_name": "v0.26.21",
-  "name": "NotTube 0.26.21",
-  "published_at": "2026-12-09T12:09:35Z",
+  "tag_name": "v0.26.22",
+  "name": "NotTube 0.26.22",
+  "published_at": "2026-12-09T12:43:57Z",
   "assets": [
     {
-      "name": "nottube_0.26.21_amd64.deb",
-      "browser_download_url": "https://raw.githubusercontent.com/ransisco/cosmos-updates/5203758e96dbc0de11f48d214fab32febbb1f0d0/nottube/dl/nottube_0.26.21_amd64.deb"
+      "name": "nottube_0.26.22_amd64.deb",
+      "browser_download_url": "https://raw.githubusercontent.com/ransisco/cosmos-updates/ff9e2cd4706aaea4f1bcf1d7c3728740fac26bef/nottube/dl/nottube_0.26.22_amd64.deb"
     }
   ]
 }
