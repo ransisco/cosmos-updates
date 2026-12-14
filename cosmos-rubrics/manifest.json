@@ -1,7 +1,7 @@
 {
-  "version": "3.4-77",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-77/update-3.4-77.zip",
-  "sha256": "20e88330a23473fde553b5dfc944210c518d9fb01584be5f55a75a840e145e08",
-  "sig": "MEUCIQDF5IQjIel6iZIcm144QGXIJI0Wl28S54lbv0CWRxPybwIgNKE12KzBMGD+VYsDcqcjOFHcdH8rYZw3oMKgoe0zKDc=",
-  "notes": "Nueva sección Reuniones con padres: alumnos activos de los grupos con Reading (Flyers, B1, B2), hermanos unidos por apellidos (editable), horario de reuniones en dos días de 16:00 a 21:00 en orden Flyers, B1, B2, y exportación a PDF y CSV. Todo se calcula en tu ordenador."
+  "version": "3.4-78",
+  "sha256": "5e1c41ac432e52c1ceea611553185b66d86c3139af1495189de987a261f31014",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-78/update-3.4-78.zip",
+  "sig": "MEUCIGo0+mCBDAA8BfoM6gFH7Kn4BwkkOv6yEOoCd4ZJ9xcqAiEAvu2PC9aCeqee9vVnLiGofhclaAQmS5m532w61aQw9iY=",
+  "notes": "Reports from Assessment, editable seasonal PDFs and exam history under Assessment."
 }
