@@ -1,7 +1,7 @@
 {
-  "version": "3.4-80",
-  "sha256": "e7b6755f72745e73e5c0d6b33cb909acec34fa3218fa00f27c4ac80835eb1ad7",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-80/update-3.4-80.zip",
-  "sig": "MEYCIQCW+QuT9rYw/FYZOeMzGssd4QYF4tF3qM8gLViIbf0oSQIhAIltZJeQAE19qI0U9HJNC5IGfmMyLlCuAIr6s+m1MXLp",
-  "notes": "Reports: destrezas por nivel (B1/Flyers/Pre-B1 con 4; B2/C1/C2 con Reading and Use of English combinada), selector de tests marcable con media en vivo, marca de importante con estrella y fecha del registro del test sin paso extra."
+  "version": "3.4-81",
+  "sha256": "960c809a1386f891dbf53c2d3ec28978e3d3c9612c8ca412a9f92ccc81360fc6",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-81/update-3.4-81.zip",
+  "sig": "MEUCIQDQ7p3xd0/xQnqBAj6QEsFrDKLT+jtbnTI/ZsfI7EGSXwIgGgE23N2SeRZpvc1sXRHTK6MIVRtCXH0wDxu6jpoLCsk=",
+  "notes": "Generar PDF va directo a guardar el informe con el modelo acordado (logo COSMO SCHOOL incluido por defecto), con motivos de Navidad, primavera y verano. Sin datos de alumnos en el paquete."
 }
