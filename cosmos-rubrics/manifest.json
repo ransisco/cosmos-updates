@@ -1,7 +1,7 @@
 {
-  "version": "3.4-78",
-  "sha256": "5e1c41ac432e52c1ceea611553185b66d86c3139af1495189de987a261f31014",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-78/update-3.4-78.zip",
-  "sig": "MEUCIGo0+mCBDAA8BfoM6gFH7Kn4BwkkOv6yEOoCd4ZJ9xcqAiEAvu2PC9aCeqee9vVnLiGofhclaAQmS5m532w61aQw9iY=",
-  "notes": "Reports from Assessment, editable seasonal PDFs and exam history under Assessment."
+  "version": "3.4-79",
+  "sha256": "a56329a679ffc71a736ed05aa8961fe63adf03d3cfccd777de055c1df5cab7c3",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-79/update-3.4-79.zip",
+  "sig": "MEQCIGFJtZIWNM1BpJdJ5Lq2yyRnLpB2QN50lWI4gSrUnFlSAiBd5xk3uv3GhyMV15wL5ZXmxMj2aQZgLzXBSkpq35tDeg==",
+  "notes": "Baremos Cambridge actualizados a las hojas nuevas (B1 y B2): conversiones corregidas, Listening con puntos y Pass at Grade, recálculo único de notas guardadas con copia de seguridad verificada y reversión selectiva. A2/C1/C2 sin cambios."
 }
