@@ -1,7 +1,7 @@
 {
-  "version": "3.4-81",
-  "sha256": "960c809a1386f891dbf53c2d3ec28978e3d3c9612c8ca412a9f92ccc81360fc6",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-81/update-3.4-81.zip",
-  "sig": "MEUCIQDQ7p3xd0/xQnqBAj6QEsFrDKLT+jtbnTI/ZsfI7EGSXwIgGgE23N2SeRZpvc1sXRHTK6MIVRtCXH0wDxu6jpoLCsk=",
-  "notes": "Generar PDF va directo a guardar el informe con el modelo acordado (logo COSMO SCHOOL incluido por defecto), con motivos de Navidad, primavera y verano. Sin datos de alumnos en el paquete."
+  "version": "3.4-82",
+  "sha256": "d24c8a0cdf02e4a3b243ef416008892677939266d14bbac54a85f446c783d151",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-82/update-3.4-82.zip",
+  "sig": "MEQCIAF76S2AozNmO1eigtnEBM23zD+G2tEsQepkcJXoZJoEAiBjrJPubJO5obLfJ76T8llW9G7aHB5kAD6Bx+sakbLQgQ==",
+  "notes": "Reports: medias de los tests seleccionados y nota del Final Test por escala. Generate PDF recuerda la última carpeta y propone el nombre del alumno seguido de .report.pdf."
 }
