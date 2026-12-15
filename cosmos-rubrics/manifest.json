@@ -1,7 +1,7 @@
 {
-  "version": "3.4-79",
-  "sha256": "a7d7b03b80f6769988efaadd8de003edb95827fd51912edab8097e197423ceee",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-79/update-3.4-79.zip",
-  "sig": "MEYCIQCpWgKM3JauQpqlHYPeAPxqXWQYHxqUl2FlpoZ8VZxu5gIhAJNZNxDojaS3BLnVW6viYExuhK1C4jtjqYfpNEdDHqBo",
-  "notes": "Baremos Cambridge actualizados a las hojas nuevas (B1 y B2): conversiones corregidas, Listening con puntos y Pass at Grade, recálculo único de notas guardadas con copia de seguridad verificada y reversión selectiva. A2/C1/C2 sin cambios."
+  "version": "3.4-80",
+  "sha256": "e7b6755f72745e73e5c0d6b33cb909acec34fa3218fa00f27c4ac80835eb1ad7",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-80/update-3.4-80.zip",
+  "sig": "MEYCIQCW+QuT9rYw/FYZOeMzGssd4QYF4tF3qM8gLViIbf0oSQIhAIltZJeQAE19qI0U9HJNC5IGfmMyLlCuAIr6s+m1MXLp",
+  "notes": "Reports: destrezas por nivel (B1/Flyers/Pre-B1 con 4; B2/C1/C2 con Reading and Use of English combinada), selector de tests marcable con media en vivo, marca de importante con estrella y fecha del registro del test sin paso extra."
 }
