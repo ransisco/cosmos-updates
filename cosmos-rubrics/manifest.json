@@ -1,7 +1,7 @@
 {
-  "version": "3.4-82",
-  "sha256": "d24c8a0cdf02e4a3b243ef416008892677939266d14bbac54a85f446c783d151",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-82/update-3.4-82.zip",
-  "sig": "MEQCIAF76S2AozNmO1eigtnEBM23zD+G2tEsQepkcJXoZJoEAiBjrJPubJO5obLfJ76T8llW9G7aHB5kAD6Bx+sakbLQgQ==",
-  "notes": "Reports: medias de los tests seleccionados y nota del Final Test por escala. Generate PDF recuerda la última carpeta y propone el nombre del alumno seguido de .report.pdf."
+  "version": "3.4-83",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-83/update-3.4-83.zip",
+  "sha256": "ef3c41693bd7e2fa02f0b0878c46a8d857ae956ba3e6547aa8a11e54e20933e7",
+  "sig": "MEUCIQD0Q7jYf/j35SqA3uSvBmaSUD0At7a1rrUDNEGN/tl3pwIgP8wP5D/uNb9koBpsf+g1eyfRWqTJoBfgikKAsjGleHc=",
+  "notes": "Reports: Students statistics por alumno (resultados por parte, sugerencia, tareas y asistencia). El PDF no cambia. Agenda: solo recuerda tareas sin marcas en Tasks."
 }
