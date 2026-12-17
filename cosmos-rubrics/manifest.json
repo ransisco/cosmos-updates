@@ -1,7 +1,7 @@
 {
-  "version": "3.4-84",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-84/update-3.4-84.zip",
-  "sha256": "e0354ff2f4a4e104987e20b5935b095ba83501ff42a713993b6f0cfbb33fb081",
-  "sig": "MEUCIATuFsWpVfSa5N3kkROZJqm/JZ0xlV3QGQu7Za4Luk+sAiEAgmz6uROK7uVog9tO7dcLVxv4vmwnbeZPa7c9eUkmNtw=",
-  "notes": "Reports: nota global por destreza sin desglose por partes; sugerencias de Speaking y Reading, y tests PREB1 no Cambridge por nombre y tipo. El PDF y sus valoraciones manuales no cambian."
+  "version": "3.4-85",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-85/update-3.4-85.zip",
+  "sha256": "3809b3d2da8edf356a3e5f61115b01f36d22e490fd14bcf373e48fad823b2f02",
+  "sig": "MEUCIGWetFCVKviiDJPTcHKXvwrBQW22opzY4eAyVkqQDyhVAiEA/RPhdbMTaxOcuFebrTHoVJSTQ6y/Jeb2gVXoI2JQRKk=",
+  "notes": "Reports B2: Reading y Use of English en columnas separadas, con sus notas, media aritmetica y diferencia en Statistics, Edit report y el PDF. Las valoraciones del PDF siguen siendo manuales."
 }
