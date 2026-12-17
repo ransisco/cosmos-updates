@@ -1,7 +1,7 @@
 {
-  "version": "3.4-83",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-83/update-3.4-83.zip",
-  "sha256": "ef3c41693bd7e2fa02f0b0878c46a8d857ae956ba3e6547aa8a11e54e20933e7",
-  "sig": "MEUCIQD0Q7jYf/j35SqA3uSvBmaSUD0At7a1rrUDNEGN/tl3pwIgP8wP5D/uNb9koBpsf+g1eyfRWqTJoBfgikKAsjGleHc=",
-  "notes": "Reports: Students statistics por alumno (resultados por parte, sugerencia, tareas y asistencia). El PDF no cambia. Agenda: solo recuerda tareas sin marcas en Tasks."
+  "version": "3.4-84",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/3.4-84/update-3.4-84.zip",
+  "sha256": "e0354ff2f4a4e104987e20b5935b095ba83501ff42a713993b6f0cfbb33fb081",
+  "sig": "MEUCIATuFsWpVfSa5N3kkROZJqm/JZ0xlV3QGQu7Za4Luk+sAiEAgmz6uROK7uVog9tO7dcLVxv4vmwnbeZPa7c9eUkmNtw=",
+  "notes": "Reports: nota global por destreza sin desglose por partes; sugerencias de Speaking y Reading, y tests PREB1 no Cambridge por nombre y tipo. El PDF y sus valoraciones manuales no cambian."
 }
