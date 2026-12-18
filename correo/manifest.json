@@ -1,8 +1,8 @@
 {
   "app": "correo",
-  "version": "2.3.16",
-  "url": "https://github.com/ransisco/cosmos-updates/releases/download/email-2.3.16/update-2.3.16.zip",
-  "sha256": "63c85193d7643758dc5f7fa8968b6acb6f91f146ef256b7733833ad3f3fc37b2",
-  "notes": "Avisa solo del correo que entra en la bandeja de entrada: lo que cae en no deseado o eliminados llega igual, pero sin notificación. Al abrir, vuelves a la carpeta donde te quedaste y la ventana se abre como la dejaste (maximizada, pantalla completa o tu tamaño). Icono de sincronizar más pequeño.",
-  "sig": "isLRKR/+zH/zhgy3l33VzdJ8D3vWjkR0YPUGdJUOiA1WY+XfJcBu5wSXoiVVAgddEeQ9ewbmAKLhjh5vcQ8NxTAUfwpwIrJdDES/oKkvysTVXgl3ViY9c+prOyZLbO1YK5TbaZPWJK7SuP64H3db74qkXD+5Xgez/4SfWCE/6J3gGXbQFuS+EuoZ/TkLOrI0ZPyzaEKiL5naJlIRue52/fkdLkaqvHDiy/uILSjUbvhdzUvxtYNLqh+0HsalPN+yi0L+blnYUB528wpmuRX8S0NdPiqwljx5ocOMBOnL4TqNZoYvNhS+k6DRBN7yya3xU0L3PFmCAi8p5Uh2PBW3BQ=="
+  "version": "2.3.17",
+  "url": "https://github.com/ransisco/cosmos-updates/releases/download/email-2.3.17/update-2.3.17.zip",
+  "sha256": "1b77cf163e2e59437bf1cbae753ab6caab7c5b7f98dfa76247b5f4a882040d0e",
+  "notes": "La ventana vuelve a caber en la pantalla y se puede encoger. El menú de clic derecho incluye las acciones de correo en el panel de lectura. Al reenviar, Email espera los adjuntos y permite reintentar si no se descargan.",
+  "sig": "hE4UHIVYR4v6lZd0Y/fQpbgqX3hMAbdjLmlKYVxj8KGet/SMa1GytvkSycZ/R9kVbaupswqFqEDj14Hc6FRo5KEKoCPXJ68LFMrUbq2C16EF5EFLJd76/bUqQFpp2JCjhxVtCur5WXrI6eJVG6ZPhiG51V8LX7jC9kTcttj17R7GONwu7TqgBU6i2YZ555XCrLxLzQ1pydEulUpXlh3BABQJThr1Fqb4g3SWoOomIXon5FbDjYE2BG8hRbtc6+mPsZllegsDz+gqOmC5dKF/nYBNUJ27x7LYqjU8soYcyKtUIKcj/9hfB+Fnd29+ilNMNa2kwr3ItdJe0Op7Ya7zcA=="
 }
